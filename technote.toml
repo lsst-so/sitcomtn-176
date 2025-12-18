@@ -21,3 +21,10 @@ orcid = "https://orcid.org/0000-0002-1557-3560"
 name = "Vera C. Rubin Observatory Project Office"
 internal_id = "RubinObs"
 address = "Tucson"
+
+[[technote.authors]]
+name.given = "Nacho"
+name.family = "Sevilla"
+internal_id = "sevillai"
+affiliations = [{name = "CIEMAT", internal_id = "CIEMAT", address = "Av. Complutense 40 28040 Madrid Spain"}]
+
